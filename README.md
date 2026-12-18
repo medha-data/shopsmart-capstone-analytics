@@ -51,6 +51,26 @@ Developed a three-page interactive report covering:
 - Executive sales performance and KPIs.
 - Customer retention and cohort analysis.
 - Revenue forecasting and seasonality.
+## Power BI Dashboard Visualizations
+
+### 1. Sales Performance Overview
+
+Interactive executive dashboard highlighting $6.66 million in revenue, $3.09 million in profit, and a 46.42% profit margin, with filters for year, country and marketing campaign.
+
+![Sales Overview](sales-overview.png)
+
+### 2. Customer Retention & Cohort Analysis
+
+Monthly cohort analysis visualizing repeat purchasing behavior and customer retention patterns across 2024–2025.
+
+![Customer Cohort Analysis](customer-cohort-analysis.png)
+
+### 3. Revenue Forecasting
+
+A 12-month revenue forecast incorporating historical sales trends, seasonality and a 95% confidence interval, with projected 2026 revenue of approximately $3.34 million.
+
+![Revenue Forecast](revenue-forecast.png)
+
 
 ## Key Business Findings
 
